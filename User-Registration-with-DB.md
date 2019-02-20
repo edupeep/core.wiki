@@ -1,9 +1,11 @@
-Fields:
-UserID (auto-generated)
-UserName (unique)
-Password
-Role
-IsTempPassword
-LastLogin
-Status
+**Fields:**
+
+* UserID (auto-generated)
+* UserName (unique)
+* Password
+* Role
+* IsTempPassword
+* LastLogin
+* Status
+
 
