@@ -1,6 +1,6 @@
 **Fields:**
 
-* UserID (auto-generated)
+* UserId (auto-generated)
 * UserName (unique)
 * Password
 * Role
